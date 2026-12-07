@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1b202b">
+  <title>Bilgi Kartları</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <main class="quiz">
+    <header class="masthead">
+      <h1>Bilgi Kartları</h1>
+      <p id="bank-size"></p>
+    </header>
+    <div class="toolbar">
+      <button type="button" id="draw" class="primary" disabled>Kart çek</button>
+      <button type="button" id="roll" disabled>Renk seç</button>
+      <output class="result" id="result" aria-live="polite">Renk seçilmedi</output>
+    </div>
+    <article class="card" aria-labelledby="side">
+      <header class="card-header">
+        <div>
+          <p id="card-number" class="card-number"></p>
+          <h2 id="side">Sorular</h2>
+        </div>
+        <button type="button" id="flip" disabled>Cevapları göster <span aria-hidden="true">⇄</span></button>
+      </header>
+      <p class="message" id="message" role="status">Kartlar yükleniyor…</p>
+      <ul class="entries" id="entries"></ul>
+    </article>
+    <nav class="history" aria-label="Kart geçmişi">
+      <button type="button" id="back" disabled><span aria-hidden="true">←</span> Önceki kart</button>
+      <output id="history" aria-live="polite"></output>
+      <button type="button" id="forward" disabled>Sonraki kart <span aria-hidden="true">→</span></button>
+    </nav>
+  </main>
+</body>
+</html>
